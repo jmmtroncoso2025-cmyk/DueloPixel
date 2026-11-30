@@ -1,0 +1,9 @@
+# Pistola ACME: dispara una bola de energia recta y rapida (sale en el cuadro 3 de 9_SPECIAL)
+fire=2
+frame=0.09
+damage=14
+speed=1500
+vy=0
+gravity=0
+spin=0
+cooldown=3

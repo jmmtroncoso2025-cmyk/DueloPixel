@@ -1,0 +1,10 @@
+# Lanza un cuchillo en linea recta (sale de la mano en el cuadro 3 de 9_SPECIAL)
+# proj.png = cuchillo en vuelo, impact.png = chispas al golpear
+fire=2
+frame=0.09
+damage=14
+speed=1000
+vy=0
+gravity=0
+spin=0
+cooldown=2.5

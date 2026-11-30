@@ -1,0 +1,8 @@
+# Lista de escenarios:  id;NOMBRE   (el dibujo es assets/bg/<id>.png, 1664x720; el suelo empieza a 128 px desde abajo)
+# Maximo 7 (la casilla ALEATORIO ocupa la octava). Para regenerar los nuevos: python3 tools/make_stages.py
+forest;BOSQUE
+desierto;DESIERTO
+ciudad;CIUDAD
+nieve;NIEVE
+volcan;VOLCÁN
+cementerio;CEMENTERIO

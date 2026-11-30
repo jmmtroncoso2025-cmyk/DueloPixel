@@ -1,0 +1,12 @@
+# Lista de personajes por categoria:
+# [CATEGORIA] abre una categoria (SLASHER, SUPERS, ANIME). Debajo, un personaje por linea:  id;NOMBRE
+
+[SLASHER]
+jason;JASON
+springtrap;SPRINGTRAP
+
+[SUPERS]
+duckdodger;DUCK DODGER
+
+[ANIME]
+anya;ANYA

@@ -1,0 +1,10 @@
+# Lanza su machete en linea recta (sale de la mano en el cuadro 4 de 9_SPECIAL)
+# proj.png = machete en vuelo (opcional: proj2.png se alterna con el, impact.png = efecto al golpear)
+fire=3
+frame=0.08
+damage=18
+speed=1000
+vy=0
+gravity=0
+spin=0
+cooldown=3.0

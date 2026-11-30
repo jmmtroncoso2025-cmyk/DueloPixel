@@ -1,0 +1,9 @@
+# Anya invoca a Loid, que dispara su pistola (sale en el cuadro 3 de 9_SPECIAL)
+fire=2
+frame=0.11
+damage=18
+speed=1700
+vy=0
+gravity=0
+spin=0
+cooldown=3.5
